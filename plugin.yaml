@@ -1,0 +1,5 @@
+name: hermes-usage-dashboard
+version: 1.0.0
+description: "Hermes token/istek istatistik panosu (OpenRouter Activity tarzı): model, sağlayıcı, kaynak ve görev kırılımıyla istek sayısı, token hacmi, cache-hit, maliyet — state.db'den salt-okunur okur."
+author: kIrik
+kind: standalone

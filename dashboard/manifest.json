@@ -1,0 +1,12 @@
+{
+  "name": "hermes-usage-dashboard",
+  "label": "Token Kullanımı",
+  "description": "OpenRouter Activity tarzı Hermes token/istek panosu: state.db'den salt-okunur istatistikler (model/sağlayıcı/kaynak/görev kırılımı, cache-hit, maliyet).",
+  "icon": "Activity",
+  "version": "1.0.0",
+  "tab": {
+    "path": "/hermes-usage",
+    "hidden": true
+  },
+  "api": "plugin_api.py"
+}
